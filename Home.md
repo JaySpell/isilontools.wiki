@@ -12,50 +12,53 @@ The biggest missing piece of this repo is the secret.py file - which was setup a
 
 secret.py should look like the following in order for the code to function properly.
 
-`
-ISL_USER = 'username'
-ISL_PASS = 'strongpassword'
-APP_DIRECTORY = '/var/www/quota/'
-JSON_OUT = '/var/www/quota/dumpfiles/'
-LDAP_SRV = 'dc_ip_address'
-BASE_DN = 'OU=Groups,DC=name,DC=org'
-AUTH_GRP = 'Group Name'
-UPN = '@name.org'
-SERVER = "https://isilon_ip_address:8080"
+    '''
+    Secret file used to store private
+    info - vars pulled through
+    function below
+    ''''
+    ISL_USER = 'username'
+    ISL_PASS = 'strongpassword'
+    APP_DIRECTORY = '/var/www/quota/'
+    JSON_OUT = '/var/www/quota/dumpfiles/'
+    LDAP_SRV = 'dc_ip_address'
+    BASE_DN = 'OU=Groups,DC=name,DC=org'
+    AUTH_GRP = 'Group Name'
+    UPN = '@name.org'
+    SERVER = "https://isilon_ip_address:8080"
 
-def get_username():
-    global ISL_USER
-    return ISL_USER
+    def get_username():
+        global ISL_USER
+        return ISL_USER
 
-def get_app_dir():
-    global APP_DIRECTORY
-    return APP_DIRECTORY
+    def get_app_dir():
+        global APP_DIRECTORY
+        return APP_DIRECTORY
 
-def get_server():
-    global SERVER
-    return SERVER
+    def get_server():
+        global SERVER
+        return SERVER
 
-def get_password():
-    global ISL_PASS
-    return ISL_PASS
+    def get_password():
+        global ISL_PASS
+        return ISL_PASS
 
-def get_json_path():
-    global JSON_OUT
-    return JSON_OUT
+    def get_json_path():
+        global JSON_OUT
+        return JSON_OUT
 
-def get_ldap_srv():
-    global LDAP_SRV
-    return LDAP_SRV
+    def get_ldap_srv():
+        global LDAP_SRV
+        return LDAP_SRV
 
-def get_base_dn():
-    global BASE_DN
-    return BASE_DN
+    def get_base_dn():
+        global BASE_DN
+        return BASE_DN
 
-def get_auth_grp():
-    global AUTH_GRP
-    return AUTH_GRP
+    def get_auth_grp():
+        global AUTH_GRP
+        return AUTH_GRP
 
-def get_upn():
-    global UPN
-    return UPN
-`
+    def get_upn():
+        global UPN
+        return UPN

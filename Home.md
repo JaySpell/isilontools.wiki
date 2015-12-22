@@ -12,7 +12,8 @@ The biggest missing piece of this repo is the secret.py file - which was setup a
 
 secret.py should look like the following in order for the code to function properly.
 
-`ISL_USER = 'username'
+`
+ISL_USER = 'username'
 ISL_PASS = 'strongpassword'
 APP_DIRECTORY = '/var/www/quota/'
 JSON_OUT = '/var/www/quota/dumpfiles/'
